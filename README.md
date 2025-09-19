@@ -1,1 +1,1 @@
-# exercicio_de_logica
+# exercicios_de_logica
